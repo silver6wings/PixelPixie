@@ -1,0 +1,10 @@
+{
+  "appid": "touristappid",
+  "projectname": "PixelPixie",
+  "compileType": "game",
+  "setting": {
+    "es6": false,
+    "minified": true,
+    "urlCheck": true
+  }
+}
